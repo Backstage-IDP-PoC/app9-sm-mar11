@@ -1,0 +1,17 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: app9-sm-mar11
+  description: Python app that displays time - named app9-sm-mar11
+  annotations:
+    github.com/project-slug: Backstage-IDP-PoC/app9-sm-mar11
+    backstage.io/techdocs-ref: dir:.
+    jenkins.io/job-full-name:  Backstage_PoC/app9-sm-mar11/main
+    argocd/app-name: app9-sm-mar11
+    argocd/instance-name: main
+ 
+spec:
+  type: service
+  owner: development
+
+  lifecycle: experimental
